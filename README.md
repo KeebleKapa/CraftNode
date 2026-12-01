@@ -47,6 +47,28 @@ Force the online development state:
 .\gradlew.bat run --args="--online"
 ```
 
+## Build an executable JAR
+
+Build and test the application:
+
+```powershell
+.\gradlew.bat clean build
+```
+
+The executable JAR is written to:
+
+```text
+build\libs\CraftNode-0.1.0-SNAPSHOT.jar
+```
+
+Start it from a terminal with:
+
+```powershell
+java -jar .\build\libs\CraftNode-0.1.0-SNAPSHOT.jar
+```
+
+The JAR includes CraftNode's JavaFX dependencies and the native JavaFX files for the operating system on which it was built. Build the Windows JAR on Windows and the macOS JAR on macOS. Java 21 or newer must be installed, and double-click launching also requires the operating system's `.jar` file association to point to Java. A future native installer/runtime-image milestone will remove that end-user Java requirement.
+
 ## Test
 
 ```powershell

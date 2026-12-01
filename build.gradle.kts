@@ -1,3 +1,4 @@
+import org.gradle.api.file.DuplicatesStrategy
 import org.gradle.api.tasks.compile.JavaCompile
 
 plugins {
@@ -40,4 +41,28 @@ tasks.withType<JavaCompile>().configureEach {
 
 tasks.test {
     useJUnitPlatform()
+}
+
+// Keep the launcher as a plain Java class (rather than a JavaFX Application
+// subclass) so the resulting fat JAR can be started with `java -jar`.
+tasks.jar {
+    manifest {
+        attributes(
+            "Main-Class" to application.mainClass.get(),
+            "Implementation-Title" to "CraftNode",
+            "Implementation-Version" to project.version,
+        )
+    }
+
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    from({
+        configurations.runtimeClasspath.get().map { dependency ->
+            if (dependency.isDirectory) dependency else zipTree(dependency)
+        }
+    })
+
+    // Dependency signatures and module descriptors are not valid after their
+    // contents have been merged into a single executable JAR.
+    exclude("META-INF/*.SF", "META-INF/*.DSA", "META-INF/*.RSA")
+    exclude("**/module-info.class")
 }
