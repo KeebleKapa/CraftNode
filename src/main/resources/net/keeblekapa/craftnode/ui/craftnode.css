@@ -1,0 +1,629 @@
+.craftnode-root,
+.dialog-pane {
+    -cn-canvas: #111815;
+    -cn-panel: #1b2520;
+    -cn-elevated: #24312a;
+    -cn-inset: #0d1310;
+    -cn-text: #f4f7e9;
+    -cn-muted: #aebbaa;
+    -cn-line: #3e5546;
+    -cn-line-strong: #75946f;
+    -cn-accent: #83bd55;
+    -cn-accent-alt: #58a9d6;
+    -cn-accent-text: #0b1507;
+    -cn-success: #83bd55;
+    -cn-warning: #f1bf50;
+    -cn-danger: #e26b5b;
+    -cn-shadow: rgba(0, 0, 0, 0.34);
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: -cn-text;
+    -fx-background-color: -cn-canvas;
+}
+
+.craftnode-root.theme-overworld.appearance-light {
+    -cn-canvas: #dce8d2;
+    -cn-panel: #f7faef;
+    -cn-elevated: #ffffff;
+    -cn-inset: #cfddc6;
+    -cn-text: #18221a;
+    -cn-muted: #506052;
+    -cn-line: #94aa8e;
+    -cn-line-strong: #58734f;
+    -cn-accent: #4f8732;
+    -cn-accent-alt: #2879a7;
+    -cn-accent-text: #ffffff;
+    -cn-success: #397a33;
+    -cn-warning: #9a6500;
+    -cn-danger: #ad3f35;
+    -cn-shadow: rgba(55, 74, 51, 0.24);
+}
+
+.craftnode-root.theme-nether-forge.appearance-dark {
+    -cn-canvas: #170d0d;
+    -cn-panel: #2a1516;
+    -cn-elevated: #3a1c1d;
+    -cn-inset: #100708;
+    -cn-text: #fff2dc;
+    -cn-muted: #d1aaa1;
+    -cn-line: #613536;
+    -cn-line-strong: #a65a47;
+    -cn-accent: #ff7448;
+    -cn-accent-alt: #e8b646;
+    -cn-accent-text: #220806;
+    -cn-success: #7fbd63;
+    -cn-warning: #ffc65c;
+    -cn-danger: #ff5b56;
+}
+
+.craftnode-root.theme-nether-forge.appearance-light {
+    -cn-canvas: #f1d9cf;
+    -cn-panel: #fff5e9;
+    -cn-elevated: #fffaf2;
+    -cn-inset: #e8c4ba;
+    -cn-text: #321514;
+    -cn-muted: #74504b;
+    -cn-line: #bd8e82;
+    -cn-line-strong: #8b4438;
+    -cn-accent: #bd3f26;
+    -cn-accent-alt: #a26a00;
+    -cn-accent-text: #ffffff;
+    -cn-success: #4b7e32;
+    -cn-warning: #8e5b00;
+    -cn-danger: #a52928;
+}
+
+.craftnode-root.theme-ender-void.appearance-dark {
+    -cn-canvas: #0c0914;
+    -cn-panel: #171225;
+    -cn-elevated: #241b38;
+    -cn-inset: #08060d;
+    -cn-text: #f5efff;
+    -cn-muted: #b5aacb;
+    -cn-line: #44345d;
+    -cn-line-strong: #76609a;
+    -cn-accent: #af78e8;
+    -cn-accent-alt: #55d3bd;
+    -cn-accent-text: #150b21;
+    -cn-success: #55d3bd;
+    -cn-warning: #e3c35f;
+    -cn-danger: #e96c8a;
+}
+
+.craftnode-root.theme-ender-void.appearance-light {
+    -cn-canvas: #e7def1;
+    -cn-panel: #fbf7ff;
+    -cn-elevated: #ffffff;
+    -cn-inset: #d9cbe7;
+    -cn-text: #241833;
+    -cn-muted: #635873;
+    -cn-line: #a998bd;
+    -cn-line-strong: #705a8d;
+    -cn-accent: #7445a4;
+    -cn-accent-alt: #17796c;
+    -cn-accent-text: #ffffff;
+    -cn-success: #17796c;
+    -cn-warning: #8a6600;
+    -cn-danger: #a43b5c;
+}
+
+.craftnode-root.theme-deep-slate.appearance-dark {
+    -cn-canvas: #0d1114;
+    -cn-panel: #171e22;
+    -cn-elevated: #222c31;
+    -cn-inset: #080b0d;
+    -cn-text: #edf3f2;
+    -cn-muted: #a3b0b3;
+    -cn-line: #3a494e;
+    -cn-line-strong: #698088;
+    -cn-accent: #4fc0a4;
+    -cn-accent-alt: #d8a85d;
+    -cn-accent-text: #061713;
+    -cn-success: #62c58e;
+    -cn-warning: #d8a85d;
+    -cn-danger: #df6f6c;
+}
+
+.craftnode-root.theme-deep-slate.appearance-light {
+    -cn-canvas: #d9e1e1;
+    -cn-panel: #f3f7f6;
+    -cn-elevated: #ffffff;
+    -cn-inset: #c9d3d3;
+    -cn-text: #162124;
+    -cn-muted: #526164;
+    -cn-line: #93a4a7;
+    -cn-line-strong: #586e73;
+    -cn-accent: #177761;
+    -cn-accent-alt: #94661d;
+    -cn-accent-text: #ffffff;
+    -cn-success: #2d7d54;
+    -cn-warning: #80561a;
+    -cn-danger: #a7403e;
+}
+
+.craftnode-root.theme-cherry-grove.appearance-dark {
+    -cn-canvas: #181115;
+    -cn-panel: #291c24;
+    -cn-elevated: #382631;
+    -cn-inset: #100a0d;
+    -cn-text: #fff2f6;
+    -cn-muted: #d0aeb9;
+    -cn-line: #604151;
+    -cn-line-strong: #a66b86;
+    -cn-accent: #f18eb5;
+    -cn-accent-alt: #86b866;
+    -cn-accent-text: #281019;
+    -cn-success: #86b866;
+    -cn-warning: #e5b85e;
+    -cn-danger: #ed6f7f;
+}
+
+.craftnode-root.theme-cherry-grove.appearance-light {
+    -cn-canvas: #f2dce5;
+    -cn-panel: #fff7f9;
+    -cn-elevated: #ffffff;
+    -cn-inset: #e8cbd7;
+    -cn-text: #321b24;
+    -cn-muted: #73515e;
+    -cn-line: #c199aa;
+    -cn-line-strong: #95566f;
+    -cn-accent: #b84f7a;
+    -cn-accent-alt: #527c37;
+    -cn-accent-text: #ffffff;
+    -cn-success: #527c37;
+    -cn-warning: #896000;
+    -cn-danger: #a43b4c;
+}
+
+.craftnode-root.theme-redstone-lab.appearance-dark {
+    -cn-canvas: #14100f;
+    -cn-panel: #241d1a;
+    -cn-elevated: #332824;
+    -cn-inset: #0c0908;
+    -cn-text: #fbf1e5;
+    -cn-muted: #bcae9e;
+    -cn-line: #51443d;
+    -cn-line-strong: #887265;
+    -cn-accent: #ed4d3e;
+    -cn-accent-alt: #49b7d2;
+    -cn-accent-text: #210705;
+    -cn-success: #77b95c;
+    -cn-warning: #e1ad47;
+    -cn-danger: #ed4d3e;
+}
+
+.craftnode-root.theme-redstone-lab.appearance-light {
+    -cn-canvas: #e9e0d5;
+    -cn-panel: #fffaf0;
+    -cn-elevated: #ffffff;
+    -cn-inset: #dbd0c4;
+    -cn-text: #2b211d;
+    -cn-muted: #685a51;
+    -cn-line: #ad9c90;
+    -cn-line-strong: #77665b;
+    -cn-accent: #b52f28;
+    -cn-accent-alt: #287a8f;
+    -cn-accent-text: #ffffff;
+    -cn-success: #4b7c36;
+    -cn-warning: #855d09;
+    -cn-danger: #a82b26;
+}
+
+.label,
+.radio-button,
+.check-box,
+.button,
+.toggle-button {
+    -fx-text-fill: -cn-text;
+}
+
+.top-bar {
+    -fx-background-color: -cn-panel;
+    -fx-border-color: transparent transparent -cn-line transparent;
+    -fx-border-width: 0 0 2px 0;
+    -fx-effect: dropshadow(gaussian, -cn-shadow, 10, 0.1, 0, 3);
+}
+
+.brand-mark {
+    -fx-min-width: 42px;
+    -fx-min-height: 42px;
+    -fx-alignment: center;
+    -fx-background-color: -cn-accent;
+    -fx-text-fill: -cn-accent-text;
+    -fx-font-family: "Consolas", "Menlo", monospace;
+    -fx-font-size: 15px;
+    -fx-font-weight: 900;
+    -fx-border-color: -cn-line-strong;
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(one-pass-box, -cn-shadow, 0, 0, 3, 3);
+}
+
+.brand-name,
+.page-title,
+.card-value,
+.hero-stat-value,
+.top-instance-name {
+    -fx-font-family: "Consolas", "Menlo", monospace;
+    -fx-font-weight: bold;
+}
+
+.brand-name {
+    -fx-font-size: 19px;
+}
+
+.top-instance-name {
+    -fx-font-size: 15px;
+}
+
+.sidebar {
+    -fx-background-color: -cn-panel;
+    -fx-border-color: transparent -cn-line-strong transparent transparent;
+    -fx-border-width: 0 2px 0 0;
+}
+
+.section-kicker,
+.sample-label {
+    -fx-font-family: "Consolas", "Menlo", monospace;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.section-kicker {
+    -fx-text-fill: -cn-muted;
+}
+
+.sample-label {
+    -fx-text-fill: -cn-warning;
+    -fx-padding: 4px 6px;
+    -fx-background-color: derive(-cn-warning, -84%);
+    -fx-border-color: -cn-warning;
+    -fx-border-width: 1px;
+}
+
+.instance-list {
+    -fx-background-color: -cn-inset;
+    -fx-border-color: -cn-line;
+    -fx-border-width: 2px;
+    -fx-padding: 3px;
+}
+
+.instance-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: -cn-text;
+    -fx-padding: 9px;
+    -fx-border-color: transparent transparent -cn-line transparent;
+}
+
+.instance-list .list-cell:hover {
+    -fx-background-color: derive(-cn-accent, -68%);
+}
+
+.instance-list .list-cell:selected {
+    -fx-background-color: derive(-cn-accent, -58%);
+    -fx-border-color: -cn-accent;
+    -fx-border-width: 1px;
+}
+
+.instance-name {
+    -fx-font-weight: bold;
+}
+
+.instance-running {
+    -fx-text-fill: -cn-success;
+    -fx-font-size: 12px;
+}
+
+.navigation-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 9px 10px;
+    -fx-cursor: hand;
+}
+
+.navigation-button:hover {
+    -fx-background-color: derive(-cn-accent, -76%);
+}
+
+.navigation-button:selected {
+    -fx-background-color: derive(-cn-accent, -64%);
+    -fx-border-color: -cn-line-strong;
+    -fx-border-width: 1px;
+}
+
+.page-scroll,
+.page-scroll > .viewport,
+.page {
+    -fx-background-color: -cn-canvas;
+}
+
+.page-title {
+    -fx-font-size: 30px;
+}
+
+.page-description {
+    -fx-text-fill: -cn-muted;
+    -fx-font-size: 15px;
+}
+
+.panel,
+.status-card {
+    -fx-background-color: -cn-panel;
+    -fx-border-color: -cn-line;
+    -fx-border-width: 2px;
+    -fx-padding: 16px;
+    -fx-effect: dropshadow(one-pass-box, -cn-shadow, 0, 0, 4, 4);
+}
+
+.hero-panel {
+    -fx-background-color: linear-gradient(to bottom right, derive(-cn-accent, -55%), -cn-panel);
+    -fx-border-color: -cn-line-strong;
+    -fx-padding: 22px;
+}
+
+.hero-stat {
+    -fx-min-width: 230px;
+    -fx-padding: 15px;
+    -fx-background-color: -cn-inset;
+    -fx-border-color: -cn-line-strong;
+    -fx-border-width: 2px;
+}
+
+.hero-stat-value {
+    -fx-font-size: 31px;
+}
+
+.status-card {
+    -fx-min-width: 205px;
+    -fx-pref-width: 205px;
+}
+
+.status-card.tone-success {
+    -fx-border-color: -cn-success;
+}
+
+.status-card.tone-warning {
+    -fx-border-color: -cn-warning;
+}
+
+.status-card.tone-danger {
+    -fx-border-color: -cn-danger;
+}
+
+.card-heading {
+    -fx-font-weight: bold;
+}
+
+.card-value {
+    -fx-font-size: 21px;
+}
+
+.muted-label {
+    -fx-text-fill: -cn-muted;
+    -fx-font-size: 12px;
+}
+
+.mono-label {
+    -fx-font-family: "Consolas", "Menlo", monospace;
+    -fx-text-fill: -cn-text;
+    -fx-font-size: 12px;
+    -fx-padding: 7px;
+    -fx-background-color: -cn-inset;
+    -fx-border-color: -cn-line;
+}
+
+.warning-copy {
+    -fx-text-fill: -cn-warning;
+    -fx-padding: 9px;
+    -fx-background-color: derive(-cn-warning, -86%);
+    -fx-border-color: -cn-warning;
+}
+
+.advanced-panel {
+    -fx-border-color: -cn-warning;
+    -fx-background-color: derive(-cn-warning, -92%);
+}
+
+.button,
+.toggle-button {
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-padding: 8px 12px;
+    -fx-font-family: "Consolas", "Menlo", monospace;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.primary-button {
+    -fx-background-color: -cn-accent;
+    -fx-text-fill: -cn-accent-text;
+    -fx-border-color: derive(-cn-accent, 35%);
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(one-pass-box, -cn-shadow, 0, 0, 2, 2);
+}
+
+.secondary-button,
+.quiet-button {
+    -fx-background-color: -cn-elevated;
+    -fx-border-color: -cn-line-strong;
+    -fx-border-width: 2px;
+}
+
+.quiet-button {
+    -fx-background-color: transparent;
+}
+
+.danger-button {
+    -fx-background-color: -cn-danger;
+    -fx-text-fill: white;
+    -fx-border-color: derive(-cn-danger, 35%);
+    -fx-border-width: 2px;
+}
+
+.button:hover,
+.toggle-button:hover {
+    -fx-opacity: 0.88;
+}
+
+.button:focused,
+.toggle-button:focused,
+.radio-button:focused,
+.check-box:focused,
+.combo-box:focused,
+.list-view:focused {
+    -fx-effect: dropshadow(gaussian, -cn-warning, 7, 0.5, 0, 0);
+}
+
+.button:disabled {
+    -fx-opacity: 0.42;
+}
+
+.status-pill {
+    -fx-padding: 6px 9px;
+    -fx-border-width: 1px;
+    -fx-font-family: "Consolas", "Menlo", monospace;
+    -fx-font-weight: bold;
+}
+
+.connectivity-online {
+    -fx-text-fill: -cn-success;
+    -fx-border-color: -cn-success;
+    -fx-background-color: derive(-cn-success, -84%);
+}
+
+.connectivity-offline {
+    -fx-text-fill: -cn-danger;
+    -fx-border-color: -cn-danger;
+    -fx-background-color: derive(-cn-danger, -84%);
+}
+
+.connectivity-checking,
+.advanced-mode {
+    -fx-text-fill: -cn-warning;
+    -fx-border-color: -cn-warning;
+    -fx-background-color: derive(-cn-warning, -86%);
+}
+
+.basic-mode {
+    -fx-text-fill: -cn-accent-alt;
+    -fx-border-color: -cn-accent-alt;
+    -fx-background-color: derive(-cn-accent-alt, -84%);
+}
+
+.mode-pill {
+    -fx-cursor: hand;
+}
+
+.progress-bar {
+    -fx-accent: -cn-accent;
+}
+
+.progress-bar > .track {
+    -fx-background-color: -cn-inset;
+    -fx-background-radius: 0;
+    -fx-border-color: -cn-line;
+}
+
+.progress-bar > .bar {
+    -fx-background-color: -cn-accent;
+    -fx-background-radius: 0;
+}
+
+.check-row {
+    -fx-padding: 8px;
+    -fx-background-color: -cn-inset;
+    -fx-border-color: -cn-line;
+}
+
+.check-mark {
+    -fx-min-width: 28px;
+    -fx-min-height: 28px;
+    -fx-alignment: center;
+    -fx-font-family: "Consolas", "Menlo", monospace;
+    -fx-font-weight: bold;
+}
+
+.check-positive {
+    -fx-background-color: -cn-success;
+    -fx-text-fill: -cn-accent-text;
+}
+
+.check-warning {
+    -fx-background-color: -cn-warning;
+    -fx-text-fill: #241b06;
+}
+
+.combo-box {
+    -fx-background-color: -cn-inset;
+    -fx-border-color: -cn-line-strong;
+    -fx-border-width: 2px;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: -cn-text;
+    -fx-background-color: -cn-inset;
+}
+
+.radio-button .radio,
+.check-box .box {
+    -fx-background-color: -cn-inset;
+    -fx-border-color: -cn-line-strong;
+    -fx-border-width: 2px;
+    -fx-background-radius: 0;
+}
+
+.radio-button:selected .dot,
+.check-box:selected .mark {
+    -fx-background-color: -cn-accent;
+}
+
+.separator .line {
+    -fx-border-color: -cn-line;
+    -fx-border-width: 1px 0 0 0;
+}
+
+.footer {
+    -fx-background-color: -cn-inset;
+    -fx-border-color: -cn-line transparent transparent transparent;
+    -fx-border-width: 2px 0 0 0;
+}
+
+.footer-safety {
+    -fx-text-fill: -cn-warning;
+    -fx-font-family: "Consolas", "Menlo", monospace;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.footer-message {
+    -fx-text-fill: -cn-muted;
+    -fx-font-size: 11px;
+}
+
+.dialog-pane {
+    -fx-background-color: -cn-panel;
+    -fx-border-color: -cn-line-strong;
+    -fx-border-width: 3px;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: -cn-elevated;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: -cn-text;
+    -fx-font-family: "Consolas", "Menlo", monospace;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane .button-bar .button {
+    -fx-background-color: -cn-elevated;
+    -fx-text-fill: -cn-text;
+    -fx-border-color: -cn-line-strong;
+    -fx-border-width: 2px;
+}
+
+.dialog-message {
+    -fx-text-fill: -cn-text;
+    -fx-font-size: 14px;
+}

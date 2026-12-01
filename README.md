@@ -1,0 +1,66 @@
+# CraftNode
+
+CraftNode is a Windows and macOS Java desktop application for managing local Java Edition Minecraft servers. The current codebase is the first runnable development foundation, not a production server manager.
+
+## Foundation milestone
+
+Implemented:
+
+- JavaFX desktop shell targeting Java 21
+- Multiple independent sample server instances
+- Separate application connectivity, server process, LAN-hosting, and external-hosting states
+- Global Basic/Advanced interface preference
+- Six theme families with light/dark preferences
+- Cross-platform application-data paths
+- Persisted application preferences and last selected instance
+- Offline launch flow via `--offline`
+- Simulated start, stop, and restart controls
+- Placeholder navigation for all major product areas
+
+Not implemented yet:
+
+- Real Minecraft process launching or supervision
+- Java runtime discovery/download
+- Server file or configuration writes
+- Mods/plugins provider integrations
+- Backups, networking changes, DNS, UPnP, or firewall operations
+- `.cnode` import/export
+- Native installers and platform runtime images
+
+The UI labels all seeded values and server actions as development samples. No real server, filesystem, firewall, router, DNS, or provider state is changed by this milestone.
+
+## Run
+
+```powershell
+.\gradlew.bat run
+```
+
+Force the offline launch path:
+
+```powershell
+.\gradlew.bat run --args="--offline"
+```
+
+Force the online development state:
+
+```powershell
+.\gradlew.bat run --args="--online"
+```
+
+## Test
+
+```powershell
+.\gradlew.bat test
+```
+
+Tests cover multi-instance isolation, application/server state independence, Basic/Advanced visibility semantics, preference persistence, platform data paths, and launch flags.
+
+## Architecture
+
+- `app`: JavaFX lifecycle, launch options, and development sample data
+- `application`: session orchestration, instance catalog, connectivity, and preference services
+- `domain`: immutable server, preference, and status models
+- `infrastructure.persistence`: platform data paths and atomic properties persistence
+- `ui`: JavaFX application shell and theme styling
+
+Minecraft runtimes will remain separate from the Java runtime used to run CraftNode itself.
