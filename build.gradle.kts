@@ -51,6 +51,8 @@ tasks.jar {
             "Main-Class" to application.mainClass.get(),
             "Implementation-Title" to "CraftNode",
             "Implementation-Version" to project.version,
+            "Implementation-Vendor" to "Keeble Kommunity",
+            "License" to "GPL-3.0-only",
         )
     }
 
@@ -65,4 +67,18 @@ tasks.jar {
     // contents have been merged into a single executable JAR.
     exclude("META-INF/*.SF", "META-INF/*.DSA", "META-INF/*.RSA")
     exclude("**/module-info.class")
+
+    from("LICENSE") {
+        into("META-INF")
+        rename { "LICENSE-CraftNode.txt" }
+    }
+    from("TRADEMARKS.md") {
+        into("META-INF")
+    }
+    from("THIRD_PARTY_NOTICES.md") {
+        into("META-INF")
+    }
+    from("licenses/openjfx") {
+        into("META-INF/licenses/openjfx")
+    }
 }

@@ -86,3 +86,15 @@ Tests cover multi-instance isolation, application/server state independence, Bas
 - `ui`: JavaFX application shell and theme styling
 
 Minecraft runtimes will remain separate from the Java runtime used to run CraftNode itself.
+
+## License
+
+Copyright (C) 2026 Keeble Kommunity.
+
+CraftNode is free software licensed under the [GNU General Public License version 3](LICENSE) (`GPL-3.0-only`). You may use, study, modify, and redistribute CraftNode under the terms of that license. CraftNode is provided without warranty.
+
+The CraftNode name and logo are not licensed under the GPL. See [TRADEMARKS.md](TRADEMARKS.md). Third-party components retain their respective licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Support CraftNode
+
+CraftNode is free and open-source software. If you would like to support its continued development, you can sponsor [KeebleKapa on GitHub](https://github.com/sponsors/KeebleKapa). Sponsorship is entirely optional and does not change your rights under the GPL.
